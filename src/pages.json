@@ -1,0 +1,21 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "桌球大师",
+        "navigationStyle": "custom",
+        "disableScroll": true,
+        "backgroundColor": "#0b1220",
+        "backgroundColorTop": "#0b1220",
+        "backgroundColorBottom": "#0b1220"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "桌球大师",
+    "navigationBarBackgroundColor": "#0b1220",
+    "backgroundColor": "#0b1220"
+  }
+}

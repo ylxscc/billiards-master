@@ -1,0 +1,26 @@
+{
+  "name": "桌球大师",
+  "appid": "",
+  "description": "Vue3 台球小游戏",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "vueVersion": "3",
+  "h5": {
+    "title": "桌球大师",
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "deviceOrientation": "landscape"
+  }
+}

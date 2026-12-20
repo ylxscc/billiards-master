@@ -1,0 +1,25 @@
+{
+  "name": "billiards-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vue3 台球小游戏，兼容微信小程序与 H5",
+  "scripts": {
+    "dev:h5": "uni",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-5030620261112001",
+    "@dcloudio/uni-components": "3.0.0-alpha-5030620261112001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-5030620261112001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5030620261112001",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "3.0.0-alpha-5030620261112001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5030620261112001",
+    "@vue/runtime-core": "^3.4.21",
+    "vite": "^5.2.8"
+  }
+}
